@@ -1,0 +1,17 @@
+{"id": "b95b44ab9478da78-eng", "kind": "decisive", "check": "number_present", "passed": true, "rule": "number_found"}
+{"id": "7cb601680dac7892-eng", "kind": "decisive", "check": "number_present", "passed": true, "rule": "number_found"}
+{"id": "a98bc09f95f4204f-eng", "kind": "decisive", "check": "number_present", "passed": false, "rule": "number_missing"}
+{"id": "eaa58b6e7985ae82-eng", "kind": "decisive", "check": "all_present", "passed": true, "rule": "all_found"}
+{"id": "19fe52c75a0571ec-eng", "kind": "decisive", "check": "all_present", "passed": true, "rule": "all_found"}
+{"id": "fdf1ac96b7525832-eng", "kind": "decisive", "check": "all_present", "passed": true, "rule": "all_found"}
+{"id": "2c89e7c0cef84abd-eng", "kind": "decisive", "check": "labels", "passed": true, "rule": "all_labels"}
+{"id": "27375c7c51aff034-eng", "kind": "decisive", "check": "labels", "passed": false, "rule": "wrong:cheese"}
+{"id": "a130c6ea53a902d2-eng", "kind": "decisive", "check": "labels", "passed": true, "rule": "all_labels"}
+{"id": "1a8c036081a4d1ff-eng", "kind": "decisive", "check": "python_stdout", "passed": true, "rule": "stdout_matches"}
+{"id": "eb3d0a335d372b07-eng", "kind": "decisive", "check": "generators", "passed": true, "rule": "solution_found"}
+{"id": "86811c719f4f32da-eng", "kind": "gate", "check": "code_block", "passed": false, "rule": "no_block"}
+{"id": "c42d59de0ccacbaf-eng", "kind": "gate", "check": "code_block", "passed": true, "rule": "block_found"}
+{"id": "634638dbcf710d07-eng", "kind": "gate", "check": "code_block", "passed": true, "rule": "block_found"}
+{"id": "978b2a7fb0d54649-eng", "kind": "gate", "check": "code_block", "passed": true, "rule": "parses"}
+{"id": "8c161a5eba50a639-eng", "kind": "gate", "check": "code_block", "passed": true, "rule": "block_found"}
+{"id": "d40e4882e7f7fe7f-eng", "kind": "gate", "check": "code_block", "passed": true, "rule": "block_found"}

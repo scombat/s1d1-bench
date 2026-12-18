@@ -1,0 +1,10 @@
+{"id": "e3d93822b841edca-eng", "status": "ok", "finish_reason": "stop", "prompt_tokens": 35, "completion_tokens": 1101, "wall_s": 10.599}
+{"id": "eaa58b6e7985ae82-eng", "status": "ok", "finish_reason": "stop", "prompt_tokens": 68, "completion_tokens": 8, "wall_s": 0.092}
+{"id": "19fe52c75a0571ec-eng", "status": "ok", "finish_reason": "stop", "prompt_tokens": 48, "completion_tokens": 13, "wall_s": 0.153}
+{"id": "3ce175ed3ef6b933-eng", "status": "ok", "finish_reason": "stop", "prompt_tokens": 27, "completion_tokens": 1178, "wall_s": 9.159}
+{"id": "9b4d1c67e687db74-eng", "status": "ok", "finish_reason": "stop", "prompt_tokens": 35, "completion_tokens": 1241, "wall_s": 9.687}
+{"id": "9af7884bcfeb25c1-eng", "status": "ok", "finish_reason": "stop", "prompt_tokens": 20, "completion_tokens": 910, "wall_s": 7.098}
+{"id": "6633824d10f9c6ca-eng", "status": "ok", "finish_reason": "stop", "prompt_tokens": 83, "completion_tokens": 1767, "wall_s": 14.08}
+{"id": "5649f92a19700204-eng", "status": "ok", "finish_reason": "stop", "prompt_tokens": 70, "completion_tokens": 691, "wall_s": 5.339}
+{"id": "d40e4882e7f7fe7f-eng", "status": "ok", "finish_reason": "stop", "prompt_tokens": 292, "completion_tokens": 2442, "wall_s": 20.284}
+{"id": "0c829b1d1e01ce98-eng", "status": "ok", "finish_reason": "stop", "prompt_tokens": 80, "completion_tokens": 1055, "wall_s": 8.434}

@@ -1,0 +1,17 @@
+{"id": "b95b44ab9478da78-eng", "kind": "decisive", "check": "number_present", "value": 3, "note": "1 + 2"}
+{"id": "7cb601680dac7892-eng", "kind": "decisive", "check": "number_present", "value": 10, "note": "two nickels = 10 cents"}
+{"id": "a98bc09f95f4204f-eng", "kind": "decisive", "check": "number_present", "value": 9300, "note": "first question only: minimum cost; every plant-outlet path costs plant base (D5 A4 H6) + outlet offset (0,1,1,2), so the optimum is 9300 whatever the allocation"}
+{"id": "eaa58b6e7985ae82-eng", "kind": "decisive", "check": "all_present", "values": [["Spain"]], "forbidden": ["Portugal", "Mexico", "Italy", "France"], "note": "country of the school"}
+{"id": "19fe52c75a0571ec-eng", "kind": "decisive", "check": "all_present", "values": [["600", "six hundred"]], "forbidden": [], "note": "Noah's age"}
+{"id": "fdf1ac96b7525832-eng", "kind": "decisive", "check": "all_present", "values": [["Wallingford"], ["Capitol Hill"], ["Crown Hill"], ["Lake City"], ["Queen Anne"], ["Edmonds"], ["Kent"], ["Bellevue", "Crossroads"], ["Federal Way"]], "forbidden": [], "note": "the nine locations"}
+{"id": "2c89e7c0cef84abd-eng", "kind": "decisive", "check": "labels", "labels": {"jalapeño": true, "apple": false, "five-alarm chili": true, "marshmallow": false, "tabasco": true, "wasabi": true}, "positive": ["spicy", "hot"], "negative": ["not spicy", "non-spicy", "not hot", "mild", "sweet"], "note": "spicy or not"}
+{"id": "27375c7c51aff034-eng", "kind": "decisive", "check": "labels", "labels": {"juice": true, "potato chips": false, "cake": true, "cheese": false}, "positive": ["sweet"], "negative": ["salty", "savory", "savoury"], "note": "sweet (true) or salty (false)"}
+{"id": "a130c6ea53a902d2-eng", "kind": "decisive", "check": "labels", "labels": {"sheep": true, "caracal": false}, "positive": ["domesticated", "domestic"], "negative": ["wild"], "note": "domesticated (true) or wild (false)"}
+{"id": "1a8c036081a4d1ff-eng", "kind": "decisive", "check": "python_stdout", "value": "hello world!", "note": "first python block run with python -I, 10 s, empty env; output compared without case and spaces"}
+{"id": "eb3d0a335d372b07-eng", "kind": "decisive", "check": "generators", "start": {"A": 30, "B": 100, "C": 50}, "target": 60, "limit": 100, "moves": [["A", "B", 30], ["A", "C", 10], ["B", "A", 20], ["B", "C", 20], ["C", "A", 10]], "steps": 3, "note": "the transfers named in the answer, in order, simulated: some run of three allowed transfers reaches 60/60/60 without passing 100"}
+{"id": "86811c719f4f32da-eng", "kind": "gate", "check": "code_block", "languages": ["python", "py"], "parse": "python", "note": "PyQt webcam app"}
+{"id": "c42d59de0ccacbaf-eng", "kind": "gate", "check": "code_block", "languages": ["kotlin", "kt"], "note": "Android VpnService"}
+{"id": "634638dbcf710d07-eng", "kind": "gate", "check": "code_block", "languages": ["tsx", "jsx", "javascript", "js", "typescript", "ts", "html"], "note": "Next.js + Tailwind navbar"}
+{"id": "978b2a7fb0d54649-eng", "kind": "gate", "check": "code_block", "languages": ["python", "py"], "parse": "python", "note": "cocotb testbench"}
+{"id": "8c161a5eba50a639-eng", "kind": "gate", "check": "code_block", "languages": ["bash", "sh", "shell", "python", "py", "ipython", "jupyter", ""], "note": "pip install, silent options"}
+{"id": "d40e4882e7f7fe7f-eng", "kind": "gate", "check": "code_block", "languages": ["cpp", "c++", "c"], "note": "MPMC queue fix (the litmus test itself is the jury's)"}

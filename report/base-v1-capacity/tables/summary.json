@@ -1,0 +1,40 @@
+{
+  "set": "base-v1-eng",
+  "candidates": [
+    "gemma4-e2b",
+    "gemma4-e4b",
+    "gemma4-12b",
+    "gemma4-31b"
+  ],
+  "judges": [
+    "qwen3",
+    "gptoss"
+  ],
+  "ids": 90,
+  "verdicts": {
+    "gemma4-e2b": {
+      "accept": 45,
+      "reject": 28,
+      "disagree": 16,
+      "abstain": 1
+    },
+    "gemma4-e4b": {
+      "accept": 50,
+      "reject": 22,
+      "disagree": 17,
+      "abstain": 1
+    },
+    "gemma4-12b": {
+      "accept": 53,
+      "reject": 15,
+      "disagree": 20,
+      "abstain": 2
+    },
+    "gemma4-31b": {
+      "accept": 63,
+      "reject": 11,
+      "disagree": 14,
+      "abstain": 2
+    }
+  }
+}

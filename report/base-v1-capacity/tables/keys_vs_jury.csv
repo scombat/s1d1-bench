@@ -1,0 +1,13 @@
+candidate,key,jury,count
+gemma4-12b,fail,accept,1
+gemma4-12b,pass,abstain,1
+gemma4-12b,pass,accept,9
+gemma4-31b,fail,accept,1
+gemma4-31b,pass,accept,9
+gemma4-31b,pass,disagree,1
+gemma4-e2b,fail,abstain,1
+gemma4-e2b,pass,accept,9
+gemma4-e2b,pass,disagree,1
+gemma4-e4b,fail,accept,1
+gemma4-e4b,fail,reject,1
+gemma4-e4b,pass,accept,9

@@ -27,6 +27,9 @@ laya = ["laya==0.4.15"]
 routellm = ["torch", "transformers", "numpy", "huggingface_hub"]
 report = ["matplotlib"]
 dev = ["pytest", "ruff"]
+vlm = [
+    "mlx-vlm==0.8.5",
+]
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/s1d1_bench"]

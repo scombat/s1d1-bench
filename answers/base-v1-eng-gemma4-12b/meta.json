@@ -1,0 +1,20 @@
+{
+  "candidate": "base-v1-eng-gemma4-12b",
+  "model": "mlx-community/gemma-4-12B-it-8bit",
+  "provider": "local",
+  "revision": "200bb6db075e137a4deb08838865ac4ddb86292e",
+  "date": "2026-12-18",
+  "temperature": 0,
+  "thinking": "off",
+  "prompts_sha256": "105e43b765fb57be8c980dcc6e2a1c6ed439139cd05e2c6e6380974063f80024",
+  "author": "scombat",
+  "replayable": true,
+  "licence": "CC-BY-4.0",
+  "notes": "gemma4: enable_thinking=False (the chat template prefills an empty thought channel): no reasoning. Run with mlx-vlm (text only), not mlx-lm.",
+  "quantization": "8bit-gs64",
+  "mlx_lm_version": "0.32.2",
+  "max_tokens": 4096,
+  "instructions": "none (the prompt is the only message)",
+  "runtime": "mlx-vlm",
+  "mlx_vlm_version": "0.8.5"
+}

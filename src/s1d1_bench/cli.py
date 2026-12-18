@@ -22,10 +22,14 @@ COMMANDS: dict[str, tuple[str, str]] = {
     "run": ("run", "run_run_cmd"),
     "report": ("report", "run_report_cmd"),
     "profile": ("profile", "run_profile_cmd"),
+    "answer": ("capacity", "run_answer_cmd"),
+    "accept": ("capacity", "run_accept_cmd"),
+    "keycheck": ("capacity", "run_keycheck_cmd"),
+    "capacity": ("capacity_report", "run_capacity_cmd"),
 }
 
 # subcommand -> the dependency group its module needs on import (report: numpy, which comes with matplotlib)
-_GROUPS = {"report": "report"}
+_GROUPS = {"report": "report", "capacity": "report"}
 
 _HELP = {
     "pool": "build the prompt pool",
@@ -46,6 +50,10 @@ _HELP = {
     "profile": (
         "time every model of a run at batch 1 after warm-up (p50, p95, mean), its peak RSS and its weights on disk"
     ),
+    "answer": "have a local candidate model answer a prompts file (answers bench, docs/44)",
+    "accept": "have a local judge grade the answers of an answers folder with the acceptance rubric",
+    "keycheck": "apply the deterministic keys of a set to an answers folder",
+    "capacity": "write the capacity curves of an answers run: tables, figures",
 }
 
 
@@ -308,6 +316,50 @@ def _profile_arguments(sub: argparse.ArgumentParser) -> None:
     )
 
 
+def _generation_arguments(sub: argparse.ArgumentParser, max_tokens: int, thinking: str) -> None:
+    sub.add_argument("--model", required=True, help="Hub repo id of an MLX model under ~/mlx-models (org--name)")
+    sub.add_argument("--prompts", type=Path, required=True, help="prompts file (jsonl of id, prompt)")
+    sub.add_argument("--ids", type=Path, default=None, help="file of ids to run, one per line (a trial)")
+    sub.add_argument("--out", type=Path, required=True, help="output folder")
+    sub.add_argument("--thinking", default=thinking, help=f"off or cap:<n> (default {thinking})")
+    sub.add_argument("--max-tokens", type=int, default=max_tokens, help=f"generated tokens at most ({max_tokens})")
+    sub.add_argument("--name", default=None, help="name recorded in meta.json (default: the folder name)")
+    sub.add_argument("--author", default="scombat", help="who runs it")
+    sub.add_argument("--notes", default=None, help="free text appended to meta.json notes")
+    sub.add_argument("--resume", action="store_true", help="go on with a run that has the same settings")
+
+
+def _answer_arguments(sub: argparse.ArgumentParser) -> None:
+    _generation_arguments(sub, 4096, "off")
+    sub.add_argument(
+        "--runtime", choices=["mlx-lm", "mlx-vlm"], default="mlx-lm", help="mlx-vlm for a model mlx-lm cannot load"
+    )
+
+
+def _accept_arguments(sub: argparse.ArgumentParser) -> None:
+    _generation_arguments(sub, 1024, "cap:512")
+    sub.add_argument("--answers", type=Path, required=True, help="answers folder of bench answer")
+
+
+def _keycheck_arguments(sub: argparse.ArgumentParser) -> None:
+    sub.add_argument("--keys", type=Path, required=True, help="keys file, data/answers/<set>.keys.jsonl")
+    sub.add_argument("--answers", type=Path, required=True, help="answers folder of bench answer")
+    sub.add_argument("--out", type=Path, required=True, help="output folder, acceptance/<set>-<candidate>-keys")
+
+
+def _capacity_arguments(sub: argparse.ArgumentParser) -> None:
+    sub.add_argument("--set", default="base-v1-eng", help="set name, prefix of the folders (base-v1-eng)")
+    sub.add_argument("--prompts", type=Path, default=Path("data/prompts/base-v1-eng.jsonl"))
+    sub.add_argument("--ids", type=Path, default=None, help="restrict to these ids (a trial)")
+    sub.add_argument("--results", type=Path, default=Path("results/base-v1.parquet"), help="reference tiers")
+    sub.add_argument("--predicted", type=Path, default=Path("classifiers/s1d1-full-int8"), help="predicted tiers")
+    sub.add_argument("--candidates", default="gemma4-e2b,gemma4-e4b,gemma4-12b,gemma4-31b")
+    sub.add_argument("--judges", default="qwen3,gptoss")
+    sub.add_argument("--answers-dir", type=Path, default=Path("answers"))
+    sub.add_argument("--acceptance-dir", type=Path, default=Path("acceptance"))
+    sub.add_argument("--out", type=Path, default=Path("report/base-v1-capacity"))
+
+
 # subcommand -> function adding its arguments to its parser
 _ARGUMENTS = {
     "pool": _pool_arguments,
@@ -323,6 +375,10 @@ _ARGUMENTS = {
     "run": _run_arguments,
     "report": _report_arguments,
     "profile": _profile_arguments,
+    "answer": _answer_arguments,
+    "accept": _accept_arguments,
+    "keycheck": _keycheck_arguments,
+    "capacity": _capacity_arguments,
 }
 
 
