@@ -1,0 +1,3 @@
+{"id": "eaa58b6e7985ae82-eng", "kind": "decisive", "check": "all_present", "passed": true, "rule": "all_found"}
+{"id": "19fe52c75a0571ec-eng", "kind": "decisive", "check": "all_present", "passed": true, "rule": "all_found"}
+{"id": "d40e4882e7f7fe7f-eng", "kind": "gate", "check": "code_block", "passed": true, "rule": "block_found"}

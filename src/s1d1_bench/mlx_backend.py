@@ -56,7 +56,7 @@ class Family:
 FAMILIES: dict[str, Family] = {
     "gemma4": Family(
         name="gemma4",
-        model_types=("gemma4", "gemma4_text"),
+        model_types=("gemma4", "gemma4_text", "gemma4_unified", "gemma4_unified_text"),
         off_kwargs={"enable_thinking": False},
         cap_kwargs={"enable_thinking": True},
         off_prefill="",
